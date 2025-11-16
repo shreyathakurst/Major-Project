@@ -1,0 +1,36 @@
+/* Updated to use Tailwind with CSS variables instead of custom CSS */
+.app {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  /* Ensure Tailwind classes work properly with theme */
+  @layer base {
+    :root {
+      --background: 0 0% 100%;
+      --foreground: 0 0% 3.6%;
+      --primary: 217.2 91.2% 59.8%;
+      --secondary: 217.2 32.6% 17.5%;
+      --accent: 16.2 95.7% 50.3%;
+      --destructive: 0 84.6% 60.3%;
+      --muted: 210 40% 96%;
+      --muted-foreground: 215.4 16.3% 46.9%;
+      --border: 214.3 31.8% 91.4%;
+      --radius: 0.5rem;
+    }
+  
+    [data-theme='dark'] {
+      --background: 0 0% 10.2%;
+      --foreground: 0 0% 97.3%;
+      --primary: 217.2 91.2% 59.8%;
+      --secondary: 217.2 32.6% 91.5%;
+      --accent: 16.2 95.7% 50.3%;
+      --destructive: 0 72.2% 50.6%;
+      --muted: 217.2 32.6% 17.5%;
+      --muted-foreground: 215 40.6% 74.9%;
+      --border: 217.2 32.6% 26.1%;
+    }
+  }
+  

@@ -1,0 +1,214 @@
+.flashcards-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .flashcards-container h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: var(--text-primary);
+  }
+  
+  .flashcards-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 20px;
+  }
+  
+  .filter-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .filter-controls select {
+    padding: 6px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .flashcard-progress {
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+  }
+  
+  .flashcard-stats {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  
+  .progress-bar-small {
+    flex: 1;
+    height: 4px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    max-width: 200px;
+  }
+  
+  .progress-fill-small {
+    height: 100%;
+    background: var(--brand-primary);
+    transition: width 0.3s ease;
+  }
+  
+  .flashcard-wrapper {
+    perspective: 1000px;
+    margin-bottom: 40px;
+    height: 350px;
+  }
+  
+  .flashcard {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+  }
+  
+  .flashcard.flipped {
+    transform: rotateY(180deg);
+  }
+  
+  .flashcard-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+  }
+  
+  .flashcard-front,
+  .flashcard-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 40px 20px;
+    box-shadow: var(--shadow-md);
+  }
+  
+  .flashcard-front {
+    color: var(--text-primary);
+  }
+  
+  .flashcard-back {
+    background: var(--bg-tertiary);
+    color: var(--brand-primary);
+    transform: rotateY(180deg);
+  }
+  
+  .card-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+  
+  .card-text {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+  
+  .flashcard-difficulty {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .difficulty-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: var(--radius-md);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  
+  .difficulty-badge.easy {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--accent-success);
+  }
+  
+  .difficulty-badge.medium {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--accent-warning);
+  }
+  
+  .difficulty-badge.hard {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--accent-error);
+  }
+  
+  .flashcard-controls {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+  }
+  
+  .control-btn {
+    padding: 10px 24px;
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .control-btn:hover {
+    background: var(--bg-tertiary);
+    border-color: var(--brand-primary);
+  }
+  
+  .control-btn.flip-btn {
+    background: var(--brand-primary);
+    color: white;
+    border: none;
+  }
+  
+  .control-btn.flip-btn:hover {
+    background: var(--brand-secondary);
+  }
+  
+  .study-btn {
+    background: var(--accent-success);
+    color: white;
+  }
+  
+  .study-btn:hover:not(:disabled) {
+    background: #059669;
+  }
+  
+  .keyboard-hint {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 12px;
+    color: var(--text-tertiary);
+  }
+  
